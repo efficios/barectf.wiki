@@ -410,13 +410,13 @@ metadata:
                 class: enum
                 value-type: uint8
                 members:
-                - HTTP
-                - HTTPS
-                - FTP
-                - TFTP
-                - SMTP
-                - DNS
-                - BOOTP
+                  - HTTP
+                  - HTTPS
+                  - FTP
+                  - TFTP
+                  - SMTP
+                  - DNS
+                  - BOOTP
               src: addr_type
               dst: addr_type
               msg_size: uint32
@@ -430,18 +430,18 @@ metadata:
                 class: enum
                 value-type: uint8
                 members:
-                - HTTP
-                - HTTPS
-                - FTP
-                - TFTP
-                - SMTP
-                - DNS
-                - BOOTP
-                - label: IMAP
-                  value: 100
-                - NTP
-                - POP
-                - LDAP
+                  - HTTP
+                  - HTTPS
+                  - FTP
+                  - TFTP
+                  - SMTP
+                  - DNS
+                  - BOOTP
+                  - label: IMAP
+                    value: 100
+                  - NTP
+                  - POP
+                  - LDAP
               src: addr_type
               dst: addr_type
               msg_size: uint32
