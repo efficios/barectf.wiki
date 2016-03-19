@@ -41,7 +41,7 @@ members:
     value: 6
   - SE7EN
   - label: TWENTY TO FOURTY
-    value: [10, 40]
+    value: [20, 40]
   - FORTY-ONE
 ```
 
