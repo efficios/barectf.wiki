@@ -229,6 +229,9 @@ metadata:
   clocks:
     sys_clock:
       freq: 2500000000
+      offset:
+        seconds: null
+        cycles: 10028
   streams:
     default:
       events:
@@ -363,8 +366,8 @@ metadata:
     sys_clock:
       description: System clock
       offset:
-        seconds: 1458353794
-        cycles: null
+        seconds: null
+        cycles: 10028
       freq: 2500000000
   trace:
     byte-order: be
