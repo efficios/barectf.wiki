@@ -340,9 +340,9 @@ metadata:
     clock-int:
       $inherit: uint64
       property-mappings:
-      - type: clock
-        name: sys_clock
-        property: value
+        - type: clock
+          name: sys_clock
+          property: value
     uuid:
       class: array
       length: 16
