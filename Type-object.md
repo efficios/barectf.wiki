@@ -1,6 +1,6 @@
 Type objects represent **CTF types**.
 
-Type objects are used at various place in the
+Type objects are used at various places in the
 [[YAML configuration file|Writing the YAML configuration file]]:
 
   * As the properties of the `type-aliases` property of the
