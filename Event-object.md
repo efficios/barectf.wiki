@@ -36,7 +36,7 @@ Both the context and payload types are optional, but the event must contain
   * Its context type
   * Its payload type
 
-Otherwise, the event cannot be completely empty.
+In other words, the event cannot be completely empty.
 
 Each field name of the `context-type` and `payload-type` properties must be a
 valid C identifier.
