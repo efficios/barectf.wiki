@@ -1,10 +1,12 @@
+![Icon made by Freepik from www.flaticon.com](https://lttng.org/blog/images/barectf.png)
+
 Welcome to the _**barectf**_ wiki!
 
 **barectf** is a command-line utility which generates C99
 code that is able to write native [Common Trace Format](http://diamon.org/ctf)
 (CTF) binary streams.
 
-Note that this wiki targets barectf 2.1.
+Note that this wiki targets barectf 2.1.3.
 
 ## Contents
 
