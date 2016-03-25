@@ -6,7 +6,7 @@ Welcome to the _**barectf**_ wiki!
 code that is able to write native [Common Trace Format](http://diamon.org/ctf)
 (CTF) binary streams.
 
-Note that this wiki targets barectf 2.1.3.
+Note that this wiki targets **barectf v2.1.3**.
 
 ## Contents
 
