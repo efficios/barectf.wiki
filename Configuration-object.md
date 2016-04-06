@@ -5,7 +5,7 @@ The **top-level configuration object** of the
 
 | Property | Type | Description | Required? | Default value |
 |---|---|---|---|---|
-| `version` | String | Set to `'2.1'` | Required | N/A |
+| `version` | String | Minimum required version of barectf (set to `'2.1'`) | Required | N/A |
 | `prefix` | String | Prefix to be used for function names, file names, etc. | Optional | `barectf_` |
 | `metadata` | [[Metadata object]] | Trace metadata | Required | N/A |
 
