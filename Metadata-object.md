@@ -95,6 +95,7 @@ trace:
       magic: uint32
       uuid: uuid
       stream_id: uint8
+$default-stream: my_stream
 streams:
   my_stream:
     packet-context-type:
