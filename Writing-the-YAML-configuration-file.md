@@ -5,7 +5,7 @@ the corresponding CTF metadata and C files.
 To start with a concrete configuration, here's some minimal configuration:
 
 ```yaml
-version: '2.1'
+version: '2.2'
 metadata:
   type-aliases:
     uint16:
@@ -33,7 +33,7 @@ metadata:
 The `version` property must be set to the version _string_ (hence the single
 quotes). As features are added to barectf and to its configuration file schema,
 this version will be bumped accordingly. The latest version of barectf
-is `2.1`.
+is `2.2`.
 
 The `metadata` property is where the properties and layout of the
 eventual CTF trace are defined. The accepted properties of each object
