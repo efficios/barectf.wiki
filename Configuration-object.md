@@ -6,6 +6,7 @@ The **top-level configuration object** of the
 | Property | Type | Description | Required? | Default value |
 |---|---|---|---|---|
 | `version` | String | Minimum required version of barectf (set to `'2.1'`) | Required | N/A |
+| `options` | [Configuration options object](#configuration-options-object) | Options | Optional | `{}` |
 | `prefix` | String | Prefix to be used for function names, file names, etc. | Optional | `barectf_` |
 | `metadata` | [[Metadata object]] | Trace metadata | Required | N/A |
 
@@ -39,4 +40,31 @@ metadata:
               a:
                 class: int
                 size: 8
+```
+
+## Configuration options object
+
+This object contains various options.
+
+### Properties
+
+| Property | Type | Description | Required? | Default value |
+|---|---|---|---|---|
+| `gen-prefix-def` | Boolean | Generate a C preprocessor definition for the effective barectf prefix | Optional | `false` |
+| `gen-default-stream-def` | Boolean | Generate a C preprocessor definition for the default stream name | Optional | `false` |
+
+If the `gen-prefix-def` option is true, then the C preprocessor
+definition `_BARECTF_PREFIX` is set to the effective
+prefix, for example:
+
+```c
+#define _BARECTF_PREFIX barectf_
+```
+
+If the `gen-default-stream-def` option is true, then the C
+preprocessor definition `_BARECTF_DEFAULT_STREAM` is set
+to the default stream name, for example:
+
+```c
+#define definition `_BARECTF_DEFAULT_STREAM my_default_stream
 ```
