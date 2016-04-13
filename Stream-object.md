@@ -65,6 +65,7 @@ The `events` property must contain at least one entry.
 ## Example
 
 ```yaml
+$default: true
 packet-context-type:
   class: struct
   fields:
