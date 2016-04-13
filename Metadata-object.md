@@ -11,6 +11,7 @@ A metadata object is used as the `metadata` property of the
 |---|---|---|---|---|
 | `type-aliases` | Associative array of strings (alias names) to [[type objects|Type object]] or strings (previous alias names) | Type aliases to be used in trace, stream, and event objects | Optional | `{}` |
 | `$log-levels` | Associative array of strings (log level names) to log level constant integers | Log levels to be used in event objects | Optional | `{}` |
+| `$default-stream` | String | Default stream name | Optional | No default stream name |
 | `clocks` | Associative array of strings (clock names) to [[clock objects|Clock object]] | Trace clocks | Optional | `{}` |
 | `env` | Associative array of strings (names) to strings or integers (values) | Trace environment variables | Optional | `{}` |
 | `trace` | [[Trace object]] | Metadata common to the whole trace | Required | N/A |
@@ -20,6 +21,12 @@ A metadata object is used as the `metadata` property of the
 All the properties which have a default value can also be set to
 `null` to force this default value. This is especially useful when
 [[including external YAML files|Including external YAML files]].
+
+The `$default-stream` property, if set, must be set to the name of
+an existing stream amongst the entries in the `streams` property.
+Note that a default stream can also be set at the
+[stream object](#stream-object) level using the `$default`
+property.
 
 Each clock name of the `clocks` property must be a valid C identifier.
 
