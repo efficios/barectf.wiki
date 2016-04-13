@@ -7,6 +7,7 @@ Stream objects are used in the `streams` property of the
 
 | Property | Type | Description | Required? | Default value |
 |---|---|---|---|---|
+| `$default` | Boolean | True if this stream is the default stream | Optional | `false` |
 | `packet-context-type` | [[Type object]] or string (alias name) | Type of packet context (must be a [[structure type object|Structure type object]]) | Required | N/A |
 | `event-header-type` | [[Type object]] or string (alias name) | Type of event header (must be a [[structure type object|Structure type object]]) | Optional | No event header |
 | `event-context-type` | [[Type object]] or string (alias name) | Type of stream event context (must be a [[structure type object|Structure type object]]) | Optional | No stream event context |
@@ -16,6 +17,11 @@ Stream objects are used in the `streams` property of the
 All the properties which have a default value can also be set to
 `null` to force this default value. This is especially useful when
 [[including external YAML files|Including external YAML files]].
+
+The `$default` property, if true, must not be set to false in
+other streams. Note that you can also set the default stream by name
+with the `$default-stream` property of the
+[metadata object](#metadata-object).
 
 Each field of the packet context structure type (`packet-context-type` property)
 corresponds to one parameter
