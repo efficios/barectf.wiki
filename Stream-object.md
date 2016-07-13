@@ -21,7 +21,7 @@ All the properties which have a default value can also be set to
 The `$default` property, if true, must not be set to false in
 other streams. Note that you can also set the default stream by name
 with the `$default-stream` property of the
-[metadata object](#metadata-object).
+[[metadata object|Metadata object]].
 
 Each field of the packet context structure type (`packet-context-type` property)
 corresponds to one parameter
