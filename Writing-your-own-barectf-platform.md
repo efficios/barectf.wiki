@@ -19,7 +19,7 @@ barectf generates a single context initialization function:
 
 ```c
 void barectf_init(
-    void *ctx,
+    void *vctx,
     uint8_t *buf,
     uint32_t buf_size,
     struct barectf_platform_callbacks cbs,
@@ -30,7 +30,7 @@ void barectf_init(
 This function must be called with each stream-specific context
 structure to be used afterwards. The parameters are:
 
-  * `ctx`: stream-specific barectf context (allocated by caller)
+  * `vctx`: stream-specific barectf context (allocated by caller)
   * `buf`: buffer to use for this stream's packet (allocated by caller)
   * `buf_size`: size of `buf` in bytes
   * `cbs`: platform callback functions to be used with this
@@ -75,7 +75,7 @@ Here's an example of a packet opening function prototype:
 ```c
 void barectf_my_stream_open_packet(
     struct barectf_my_stream_ctx *ctx,
-    float spc_something
+    float pc_something
 );
 ```
 
@@ -91,14 +91,14 @@ There's a small API to query stuff about the current packet of a
 given barectf context:
 
 ```c
-uint32_t barectf_packet_size(void *ctx);
-int barectf_packet_is_full(void *ctx);
-int barectf_packet_is_empty(void *ctx);
-uint32_t barectf_packet_events_discarded(void *ctx);
-uint8_t *barectf_packet_buf(void *ctx);
+uint32_t barectf_packet_size(const void *ctx);
+int barectf_packet_is_full(const void *ctx);
+int barectf_packet_is_empty(const void *ctx);
+uint32_t barectf_packet_events_discarded(const void *ctx);
+uint8_t *barectf_packet_buf(const void *ctx);
 void barectf_packet_set_buf(void *ctx, uint8_t *buf, uint32_t buf_size);
-uint32_t barectf_packet_buf_size(void *ctx);
-int barectf_packet_is_open(void *ctx);
+uint32_t barectf_packet_buf_size(const void *ctx);
+int barectf_packet_is_open(const void *ctx);
 ```
 
 `barectf_packet_is_full()` returns 1 if the context's current packet
