@@ -8,9 +8,9 @@ Stream objects are used in the `streams` property of the
 | Property | Type | Description | Required? | Default value |
 |---|---|---|---|---|
 | `$default` | Boolean | True if this stream is the default stream | Optional | `false` |
-| `packet-context-type` | [[Type object]] or string (alias name) | Type of packet context (must be a [[Structure type object]]) | Required | N/A |
-| `event-header-type` | [[Type object]] or string (alias name) | Type of event header (must be a [[Structure type object]]) | Optional | No event header |
-| `event-context-type` | [[Type object]] or string (alias name) | Type of stream event context (must be a [[Structure type object]]) | Optional | No stream event context |
+| `packet-context-type` | [[Structure type object]] or string (alias name) | Type of packet context | Required | N/A |
+| `event-header-type` | [[Structure type object]] or string (alias name) | Type of event header | Optional | No event header |
+| `event-context-type` | [[Structure type object]] or string (alias name) | Type of stream event context | Optional | No stream event context |
 | `events` | Associative array of event names (string) to [[Event object]]s | Stream events | Required | N/A |
 | `$include` ([[Including external YAML files]]) | String or array of strings | Include base properties from external YAML file(s) | Optional | `[]` |
 
