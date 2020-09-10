@@ -5,7 +5,7 @@
 
 Welcome to the _**barectf**_ wiki!
 
-**barectf** is a command-line utility which generates C99
+**barectf** is a command-line utility which generates ANSI C
 code that is able to write native [Common Trace Format](http://diamon.org/ctf)
 (CTF) binary streams.
 
