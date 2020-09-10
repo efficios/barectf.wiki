@@ -20,7 +20,6 @@
     * [[String type object]]
     * [[Structure type object]]
     * [[Array type object]]
-    * [[Variant type object]]
 
 ### Resources
 
