@@ -9,7 +9,7 @@ A metadata object is used as the `metadata` property of the
 
 | Property | Type | Description | Required? | Default value |
 |---|---|---|---|---|
-| `type-aliases` | Associative array of strings (alias names) to [[type objects|Type object]] or strings (previous alias names) | Type aliases to be used in trace, stream, and event objects | Optional | `{}` |
+| `type-aliases` | Associative array of strings (alias names) to [[Type object]]s or strings (previous alias names) | Type aliases to be used in trace, stream, and event objects | Optional | `{}` |
 | `$log-levels` | Associative array of strings (log level names) to log level constant integers | Log levels to be used in event objects | Optional | `{}` |
 | `$default-stream` | String | Default stream name | Optional | No default stream name |
 | `clocks` | Associative array of strings (clock names) to [[Clock object]]s | Trace clocks | Optional | `{}` |
