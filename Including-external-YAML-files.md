@@ -128,15 +128,15 @@ configuration** files. This directory is part of the default search
 directories, so the file names can be included without specifying an
 absolute path. As of this version, the provided files are:
 
-  * [`stdint.yaml`](https://github.com/efficios/barectf/blob/master/barectf/include/stdint.yaml):
+  * [`stdint.yaml`](https://github.com/efficios/barectf/blob/master/barectf/include/2/stdint.yaml):
     standard integer type aliases
-  * [`stdfloat.yaml`](https://github.com/efficios/barectf/blob/master/barectf/include/stdfloat.yaml):
+  * [`stdfloat.yaml`](https://github.com/efficios/barectf/blob/master/barectf/include/2/stdfloat.yaml):
     standard floating point number type aliases
-  * [`stdmisc.yaml`](https://github.com/efficios/barectf/blob/master/barectf/include/stdmisc.yaml):
+  * [`stdmisc.yaml`](https://github.com/efficios/barectf/blob/master/barectf/include/2/stdmisc.yaml):
     miscellaneous type aliases, like a UUID array
-  * [`lttng-ust-log-levels.yaml`](https://github.com/efficios/barectf/blob/master/barectf/include/lttng-ust-log-levels.yaml):
+  * [`lttng-ust-log-levels.yaml`](https://github.com/efficios/barectf/blob/master/barectf/include/2/lttng-ust-log-levels.yaml):
     LTTng-UST/syslog log level names and values
-  * [`trace-basic.yaml`](https://github.com/efficios/barectf/blob/master/barectf/include/trace-basic.yaml):
+  * [`trace-basic.yaml`](https://github.com/efficios/barectf/blob/master/barectf/include/2/trace-basic.yaml):
     basic trace object properties, suitable for most situations
 
 ## Example
