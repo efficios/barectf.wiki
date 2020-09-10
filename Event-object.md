@@ -22,11 +22,11 @@ containing it.
 
 Each field of the event context structure type (`context-type` property)
 corresponds to one parameter
-of the generated tracing function (prefixed with `ec_`).
+of the generated tracing function (prefixed with `sc_`).
 
 Each field of the event payload structure type (`payload-type` property)
 corresponds to one parameter
-of the generated tracing function (prefixed with `ep_`).
+of the generated tracing function (prefixed with `p_`).
 
 Both the context and payload types are optional, but the event must contain
 **at least one field** in one of the following types:
