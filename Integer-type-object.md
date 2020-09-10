@@ -11,7 +11,7 @@ See also: [[Type object]].
 | `align` | Integer (positive) | Alignment (bits) (power of two) | Optional | 8 if `size` property is a multiple of 8, else 1 |
 | `signed` | Boolean | Signedness | Optional | `false` (unsigned) |
 | `base` | Integer | Display radix, amongst: <ul><li>`bin`: binary</li><li>`oct`: octal</li><li>`dec`: decimal</li><li>`hex`: hexadecimal</li></ul> | Optional | `dec` |
-| `byte-order` | String | Byte order, amongst: <ul><li>`le`: little-endian</li><li>`be`: big-endian</li></ul> | Optional | Byte order defined in the [[trace object|Trace object]] |
+| `byte-order` | String | Byte order, amongst: <ul><li>`le`: little-endian</li><li>`be`: big-endian</li></ul> | Optional | Byte order defined in the [[Trace object]] |
 | `property-mappings` | Array of [property mapping objects](#property-mapping-object) | Property mappings of this integer type | Optional | N/A |
 
 All the properties which have a default value can also be set to
