@@ -83,7 +83,6 @@ The available configuration file objects are:
         * [[String type object]]
         * [[Array type object]]
         * [[Structure type object]]
-        * [[Variant type object]]
       * [[Clock object]]
       * [[Trace object]]
       * [[Stream object]]
