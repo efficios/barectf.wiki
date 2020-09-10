@@ -10,7 +10,7 @@ See also: [[Type object]].
 |---|---|---|---|---|
 | `class` | String | Set to `struct` or `structure` | Required | N/A |
 | `min-align` | Integer (positive) | Minimum alignment (bits) (power of two) | Optional | 1 |
-| `fields` | Associative array of field names (string) to [[type objects|Type object]] or strings (alias names) | Structure type's fields | Optional | `{}` |
+| `fields` | Associative array of field names (string) to [[Type object]]s or strings (alias names) | Structure type's fields | Optional | `{}` |
 
 All the properties which have a default value can also be set to
 `null` to force this default value. This is especially useful when
