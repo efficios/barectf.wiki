@@ -63,7 +63,7 @@ void barectf_my_stream_trace_my_event(
 
 `ctx` is the barectf context for the stream named `my_stream` (usually
 initialized and provided by the [[barectf platform]]),
-and `ep_my_field` is the value of the `my_event` event payload's
+and `p_my_field` is the value of the `my_event` event payload's
 `my_field` field.
 
 It is possible to [[include external YAML files|Including external YAML files]]
