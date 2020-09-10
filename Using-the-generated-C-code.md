@@ -32,13 +32,13 @@ The first parameter of a tracing function is always the stream-specific
 barectf context. Then, in this order:
 
   * One parameter for each custom event header field
-    (prefixed with `seh_`)
+    (prefixed with `eh_`)
   * One parameter for each custom stream event context field
-    (prefixed with `sec_`)
+    (prefixed with `ecc_`)
   * One parameter for each custom event context field
-    (prefixed with `ec_`)
+    (prefixed with `sc_`)
   * One parameter for each custom event payload field
-    (prefixed with `ep_`)
+    (prefixed with `p_`)
 
 A tracing function returns nothing: it either succeeds (the event
 is serialized in the current packet) or fails when there's no
@@ -88,12 +88,12 @@ barectf will generate the following tracing function prototype:
 /* trace (stream "default", event "my_event") */
 void barectf_default_trace_my_event(
     struct barectf_default_ctx *ctx,
-    uint16_t ec_msg_id,
-    const char *ep_src,
-    const char *ep_dst,
-    uint8_t ep_a_id,
-    int8_t ep_b_id,
-    uint16_t ep_c_id,
-    float amt
+    uint16_t sc_msg_id,
+    const char *p_src,
+    const char *p_dst,
+    uint8_t p_a_id,
+    int8_t p_b_id,
+    uint16_t p_c_id,
+    float p_amt
 );
 ```
