@@ -1,3 +1,6 @@
+:bangbang: | _IMPORTANT_: This is the documentation of barectf as of `eacd7d83`. This wiki only documents the barectf 2 YAML configuration format. This wiki is in maintenance mode and won't document features introduced after `eacd7d83`.
+:---: | :---
+
 ![Icon made by Freepik from www.flaticon.com](https://lttng.org/blog/images/barectf.png)
 
 Welcome to the _**barectf**_ wiki!
@@ -5,8 +8,6 @@ Welcome to the _**barectf**_ wiki!
 **barectf** is a command-line utility which generates C99
 code that is able to write native [Common Trace Format](http://diamon.org/ctf)
 (CTF) binary streams.
-
-Note that this wiki targets **barectf v2.2.1**.
 
 ## Contents
 
