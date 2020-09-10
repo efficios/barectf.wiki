@@ -58,7 +58,7 @@ the latter declaring the following function:
 
 ```c
 void barectf_my_stream_trace_my_event(
-    struct barectf_my_stream_ctx *ctx, uint8_t ep_my_field);
+    struct barectf_my_stream_ctx *ctx, uint8_t p_my_field);
 ```
 
 `ctx` is the barectf context for the stream named `my_stream` (usually
