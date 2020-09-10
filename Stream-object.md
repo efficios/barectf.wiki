@@ -25,7 +25,7 @@ with the `$default-stream` property of the
 
 Each field of the packet context structure type (`packet-context-type` property)
 corresponds to one parameter
-of the generated packet opening function (prefixed with `spc_`), except for the
+of the generated packet opening function (prefixed with `pc_`), except for the
 following special fields, which are automatically written if present:
 
   * `timestamp_begin` and `timestamp_end` (unsigned
@@ -55,7 +55,7 @@ stream.
 
 Each field of the stream event context structure type (`event-context-type`
 property) corresponds to one parameter of the generated tracing function
-(prefixed with `seh_`) (for a given event).
+(prefixed with `eh_`) (for a given event).
 
 Each field name of the `packet-context-type`, `event-header-type`,
 and `event-context-type` properties must be a valid C identifier.
