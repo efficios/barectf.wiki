@@ -8,11 +8,11 @@ Stream objects are used in the `streams` property of the
 | Property | Type | Description | Required? | Default value |
 |---|---|---|---|---|
 | `$default` | Boolean | True if this stream is the default stream | Optional | `false` |
-| `packet-context-type` | [[Type object]] or string (alias name) | Type of packet context (must be a [[structure type object|Structure type object]]) | Required | N/A |
-| `event-header-type` | [[Type object]] or string (alias name) | Type of event header (must be a [[structure type object|Structure type object]]) | Optional | No event header |
-| `event-context-type` | [[Type object]] or string (alias name) | Type of stream event context (must be a [[structure type object|Structure type object]]) | Optional | No stream event context |
-| `events` | Associative array of event names (string) to [[event objects|Event object]] | Stream events | Required | N/A |
-| [[<code>$include</code>|Including external YAML files]] | String or array of strings | Include base properties from external YAML file(s) | Optional | `[]` |
+| `packet-context-type` | [[Type object]] or string (alias name) | Type of packet context (must be a [[Structure type object]]) | Required | N/A |
+| `event-header-type` | [[Type object]] or string (alias name) | Type of event header (must be a [[Structure type object]]) | Optional | No event header |
+| `event-context-type` | [[Type object]] or string (alias name) | Type of stream event context (must be a [[Structure type object]]) | Optional | No stream event context |
+| `events` | Associative array of event names (string) to [[Event object]]s | Stream events | Required | N/A |
+| `$include` ([[Including external YAML files]]) | String or array of strings | Include base properties from external YAML file(s) | Optional | `[]` |
 
 All the properties which have a default value can also be set to
 `null` to force this default value. This is especially useful when
