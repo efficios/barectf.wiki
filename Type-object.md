@@ -31,7 +31,6 @@ The accepted values for the `class` property are:
 | `str`<br>`string` | String type | [[String type object]] |
 | `struct`<br>`structure` | Structure type | [[Structure type object]] |
 | `array` | Array or sequence type | [[Array type object]] |
-| `var`<br>`variant` | Variant type | [[Variant type object]] |
 
 
 ## Type inheritance
