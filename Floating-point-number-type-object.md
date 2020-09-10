@@ -10,7 +10,7 @@ See also: [[Type object]].
 | `class` | String | Set to `flt`, `float`, or `floating-point` | Required | N/A |
 | `size` | [Floating point number type size object](#floating-point-number-type-size-object) | Size parameters | Required | N/A |
 | `align` | Integer (positive) | Alignment (bits) (power of two) | Optional | 8 |
-| `byte-order` | String | Byte order, amongst: <ul><li>`le`: little-endian</li><li>`be`: big-endian</li></ul> | Optional | Byte order defined in the [[trace object|Trace object]] |
+| `byte-order` | String | Byte order, amongst: <ul><li>`le`: little-endian</li><li>`be`: big-endian</li></ul> | Optional | Native byte order defined in the [[Trace object]] |
 
 All the properties which have a default value can also be set to
 `null` to force this default value. This is especially useful when
