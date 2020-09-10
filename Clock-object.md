@@ -14,7 +14,7 @@ Clock objects are used in the `clocks` property of the
 | `offset` | [Clock offset object](#clock-offset-object) | Offset | Optional | Default clock offset object |
 | `absolute` | Boolean | Clock offset is from Unix epoch | Optional | `false` |
 | `$return-ctype` | String | Return C type of the associated clock callback | Optional | `uint32_t` |
-| [[<code>$include</code>|Including external YAML files]] | String or array of strings | Include base properties from external YAML file(s) | Optional | `[]` |
+| `$include` ([[Including external YAML files]]) | String or array of strings | Include base properties from external YAML file(s) | Optional | `[]` |
 
 All the properties which have a default value can also be set to
 `null` to force this default value. This is especially useful when
