@@ -9,8 +9,8 @@ A trace object is used as the `trace` property of the
 |---|---|---|---|---|
 | `byte-order` | String | Native byte order, amongst: <ul><li>`le`: little-endian</li><li>`be`: big-endian</li></ul> | Required | N/A |
 | `uuid` | String (UUID canonical format or `auto`) | UUID (unique identifier of this trace); automatically generated if value is `auto` | Optional | No UUID |
-| `packet-header-type` | [[Type object]] or string (alias name) | Type of packet header (must be a [[structure type object|Structure type object]]) | Optional | No packet header |
-| [[<code>$include</code>|Including external YAML files]] | String or array of strings | Include base properties from external YAML file(s) | Optional | `[]` |
+| `packet-header-type` | [[Type object]] or string (alias name) | Type of packet header (must be a [[Structure type object]]) | Optional | No packet header |
+| `$include` ([[Including external YAML files]]) | String or array of strings | Include base properties from external YAML file(s) | Optional | `[]` |
 
 All the properties which have a default value can also be set to
 `null` to force this default value. This is especially useful when
