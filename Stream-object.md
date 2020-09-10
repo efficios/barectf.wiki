@@ -54,7 +54,7 @@ stream.
 
 Each field of the stream event context structure type (`event-context-type`
 property) corresponds to one parameter of the generated tracing function
-(prefixed with `eh_`) (for a given event).
+(prefixed with `ecc_`) (for a given event).
 
 Each field name of the `packet-context-type`, `event-header-type`,
 and `event-context-type` properties must be a valid C identifier.
