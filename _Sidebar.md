@@ -9,6 +9,7 @@
 
   * [[Configuration object]]
   * [[Metadata object]]
+  * [[Trace object]]
   * [[Clock object]]
   * [[Stream object]]
   * [[Event object]]
