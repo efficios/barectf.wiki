@@ -43,7 +43,7 @@ and vice versa.
 
 Each field of the event header structure type (`event-header-type` property)
 corresponds to one parameter of the generated tracing function
-(prefixed with `eh_`) (for a given event), except for the following special
+(prefixed with `ecc_`) (for a given event), except for the following special
 fields, which are automatically written if present:
 
   * `id` (unsigned [[integer type object|Integer type object]]): event ID
