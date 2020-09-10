@@ -9,22 +9,10 @@ See also: [[Type object]].
 |---|---|---|---|---|
 | `class` | String | Set to `array` | Required | N/A |
 | `element-type` | [[Type object]] or string (alias name) | Type of array type's elements | Required | N/A |
-| `length` | Positive integer (static array) or string (variable-length array) | Array type's length | Required | N/A |
+| `length` | Positive integer (static array) or the string `dynamic` (dynamic array) | Array type's length specification | Required | N/A |
 
-If the `length` property is a string, the array type has a
-variable length (CTF sequence). In this case, the property's value
-refers to a previous structure field. The `length` property's value
-may be prefixed with one of the following strings to indicate an
-absolute lookup within a previous (or current) dynamic scope:
-
-  * `trace.packet.header.`: trace packet header
-  * `stream.packet.context.`: stream packet context
-  * `stream.event.header.`: stream event header
-  * `stream.event.context.`: stream event context
-  * `event.context.`: event context
-  * `event.payload.`: event payload
-
-The pointed field must have an unsigned integer type.
+If the `length` property is the string `dynamic`, the array type has a
+variable length (CTF sequence).
 
 ## Examples
 
@@ -38,11 +26,11 @@ element-type:
   size: 8
 ```
 
-Variable-length array of null-terminated strings:
+Dynamic array of null-terminated strings:
 
 ```yaml
 class: array
-length: previous_field
+length: dynamic
 element-type:
   class: string
 ```
