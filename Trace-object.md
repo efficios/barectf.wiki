@@ -18,7 +18,7 @@ All the properties which have a default value can also be set to
 
 Each field of the packet header structure type (`packet-header-type` property)
 corresponds to one parameter
-of the generated packet opening function (prefixed with `tph_`), except for the
+of the generated packet opening function (prefixed with `ph_`), except for the
 following special fields, which are automatically written if present:
 
   * `magic` (32-bit unsigned [[integer type object|Integer type object]]):
