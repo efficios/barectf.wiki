@@ -1,7 +1,7 @@
 ### [[Using barectf]]
 
   * [[Writing the YAML configuration file]]
-  * [[Running the <code>barectf</code> command-line tool|Running the barectf command-line tool]]
+  * [[Running the barectf command line tool]]
   * [[Using the generated C code]]
   * [[Writing your own barectf platform]]
 
