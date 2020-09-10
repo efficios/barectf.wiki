@@ -16,10 +16,9 @@ All the properties which have a default value can also be set to
 `null` to force this default value. This is especially useful when
 [[including external YAML files|Including external YAML files]].
 
-Each field of the packet header structure type (`packet-header-type` property)
-corresponds to one parameter
-of the generated packet opening function (prefixed with `ph_`), except for the
-following special fields, which are automatically written if present:
+The packet header structure type (`packet-header-type` property)
+can only contain the following special fields, which are automatically
+written by the generated tracer if present:
 
   * `magic` (32-bit unsigned [[integer type object|Integer type object]]):
     packet magic number
