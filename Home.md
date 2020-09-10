@@ -16,6 +16,6 @@ Note that this wiki targets **barectf v2.2.1**.
   * [What is CTF?](https://github.com/efficios/barectf/blob/master/README.md#what-is-ctf)
   * [[Using barectf]]
     * [[Writing the YAML configuration file]]
-    * [[Running the <code>barectf</code> command-line tool|Running the barectf command-line tool]]
+    * [[Running the barectf command-line tool]]
     * [[Using the generated C code]]
     * [[Writing your own barectf platform]]
