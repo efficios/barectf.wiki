@@ -40,7 +40,7 @@ eventual CTF trace are defined. The accepted properties of each object
 are documented in the pages of this wiki. For the moment, note simply
 that:
 
-  * The native byte order of the trace is set to `le` (little-endian)
+  * The native (target) byte order of the trace is set to `le` (little-endian)
   * There's one defined stream named `my_stream`
   * The single stream has one defined event named `my_event`
   * The single event has a structure as its payload type, with a single
