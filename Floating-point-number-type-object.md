@@ -32,8 +32,7 @@ byte-order: be
 
   * 8-bit exponent, 24-bit mantissa, 32-bit alignment: `float`
   * 11-bit exponent, 53-bit mantissa, 64-bit alignment: `double`
-  * Every other combination: `uint64_t`
-
+  * Other combination: `uint64_t`
 
 ## Floating point number type size object
 
