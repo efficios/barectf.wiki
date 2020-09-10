@@ -2,7 +2,7 @@
 
   1. [[Writing the YAML configuration file]] defining the various
      header, context, and event field types.
-  2. [[Running the <code>barectf</code> command-line tool|Running the barectf command-line tool]] with this configuration
+  2. [[Running the barectf command-line tool]] with this configuration
      file to generate the CTF metadata and C files.
   3. [[Using the generated C code]] (tracing functions), along with the
      C code provided by the appropriate barectf platform, in the source
